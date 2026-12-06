@@ -388,6 +388,40 @@ Undantag: chatt, sociala medier och innekretsregistrets hälsning.
 
 Underlag: _Snabba skrivregler_ §1.5; Isofs Frågelåda om emojier.
 
+### 19. Iscensatt betoning
+
+Test: ett signalord i början av meningen tillför ett samband som
+meningen inte redan visar, och en fråga i löptext är en som läsaren
+faktiskt ställer just där. Signalord som "Värt att notera är att",
+"Viktigt nog", "Intressant nog", "Avgörande är att" och "Framför allt"
+talar om för läsaren hur meningen ska tas innan hen har läst den. En
+fråga som texten ställer och besvarar direkt ("Resultatet? …", "Varför
+spelar det roll? Jo, …", "Vad innebär det här i praktiken?") bygger
+upp en spänning som innehållet inte har. Båda lägger till betoning utan
+att lägga till sak. Omskrivningen säger sambandet självt ("Det här
+påverkar införandet eftersom …"), låter faktumet bära sin egen vikt
+eller stryker signalordet. Posten skiljer sig från annonseringen i post
+15, som meddelar att ett påstående kommer, genom att den bara pekar ut
+hur viktigt det är.
+
+Undvik (illustrativt):
+
+> Värt att notera är att piloten gick utan ett enda avbrott. Resultatet? Snabbare ordrar och nöjdare kunder.
+
+Bättre (illustrativt):
+
+> Piloten gick utan avbrott, och ordrarna gick snabbare igenom.
+
+Undantag: ett signalord som markerar en verklig kontrast eller
+ett medgivande som meningen behöver ("Ovanligt nog i den här branschen har
+avtalet ingen bindningstid"), en fråga som läsaren just har letts fram
+till i en FAQ eller en lärotext, och repliker.
+
+Underlag: skrivmodulens katalog (`tell_catalogue`, post 16), som
+bygger på att detektorer och vana läsare räknar inledande signaladverb
+och den direkt besvarade frågan till maskinvanorna; de svenska formerna
+är en iakttagelse och ingen undersökt frekvens.
+
 ## Det katalogen inte fångar
 
 En text kan klara alla poster och ändå inte vara avsändarens. Testet
@@ -395,6 +429,33 @@ för det är om avsändaren står för varje uppgift och varje mening, och
 det står i paketet `mottagaren` och i skrivmodulens paket `integrity`.
 Katalogen används för att skriva bättre till läsaren. Den är ingen
 metod för att få en text att se mänskligt skriven ut.
+
+## Katalogen och AI-detektorer
+
+Katalogen är ett lästest och ingen ersättning för en AI-detektor, och
+en text skrivs aldrig om för att få ett lägre detektorvärde.
+Skrivmodulens `why_machine_text_fails` (§5) visar varför. Detektorer
+läser vårdad prosa som maskintext, de flaggar oftare engelska som
+skrivits av andraspråkstalare, och ett enda utbytt skiljetecken kan
+vända utslaget. Skribenter som stryker fungerande stilmedel eller lägger
+in stavfel för att verka mänskliga gör texten sämre för läsaren utan att
+säkert ändra utslaget. En omskrivning efter katalogen stryker därför
+aldrig ett stilmedel som klarar sitt test och lägger aldrig in ett fel.
+Ett tankstreck som klarar strecktestet står kvar. Att em-strecket är fel
+i svensk text (post 11) är en fråga om tecknet och har inget med
+detektorer att göra.
+
+För svensk text väger det här tyngre, men det är en slutsats och ingen
+mätning. De undersökningar som finns gäller engelska. Pangram uppger
+själv att text som gått genom maskinöversättning kan ge falska
+positiva, och en forskare som CBC intervjuade väntar sig fler
+felklassningar för språk och varieteter som detektorerna har testats
+mindre på. Någon undersökning av hur detektorer bedömer svensk text har
+inte hittats (2026-12-06). Ett detektorvärde är därför aldrig belägg för
+hur en svensk text kom till, varken avsändarens egen eller någon
+annans. Där en text kan granskas eller ifrågasättas sparar skribenten
+utkasten och versionshistoriken, enligt skrivmodulens
+`author_integrity` §6.
 
 ## Källor
 
@@ -410,3 +471,5 @@ metod för att få en text att se mänskligt skriven ut.
 - https://erigo.se/sv/artiklar/skriver-din-kollega-eller-ar-det-chatgpt-och-spelar-det-nagon-roll — Katri Lindgren, "Skriver din kollega, eller är det ChatGPT" (Erigo, 27 april 2026, uppdaterad 15 november 2026); praktikers markörer för AI-skriven svenska utan egen empiri, underlag för iakttagelserna i post 2, 5, 6, 7, 11, 14 och 15; hämtad 2026-11-23.
 - https://github.com/Trifocals7733/humanizer-svenska — humanizer-svenska (version 4.1.0, MIT), en öppen förteckning över mönster i AI-skriven svensk text utan forskningsunderlag; underlag för iakttagelserna i post 1, 3, 4, 9, 12, 16 och 17; hämtad 2026-11-23.
 - _Snabba skrivregler_ (Isof 2024) och _Myndigheternas skrivregler_ (Språkrådet 2014) citeras med avsnittsnummer; bibliografin står i profilens `sources/` och digesterna i paketet `regler`.
+- https://www.cbc.ca/news/canada/ai-scandals-pangram-publishing-9.7441826 — Natalie Stechyson, "AI detection tools like Pangram are blowing up the publishing world. Can they be trusted?" (CBC News, 4 december 2026); Pangrams egna förbehåll om maskinöversatt text och om mindre testade språk, underlag för avsnittet om AI-detektorer; hämtad 2026-12-06.
+- https://www.npr.org/2026/10/31/nx-s1-5963520/ai-writing-detectors-pangram — Windsor Johnston, "Your writing was flagged as AI. What does that actually mean?" (NPR, 31 oktober 2026); detektorernas utlösare, bland dem inledande signaladverb och den direkt besvarade frågan, underlag för post 19; hämtad 2026-12-06.
